@@ -1,0 +1,343 @@
+/* =====================================================
+   BuzzRent – arkusz stylów
+   Kolory: granat #1e2a38, pomarańcz #f28c28, tło #f4f5f7
+   ===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5f7;
+    color: #222;
+}
+
+/* ---------- Nagłówek ---------- */
+header {
+    background-color: #1e2a38;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #f28c28;
+    font-size: 32px;
+}
+
+header p {
+    margin: 4px 0;
+}
+
+.autor {
+    text-align: right;
+    font-size: 14px;
+}
+
+#zegar {
+    font-weight: bold;
+    color: #f28c28;
+}
+
+/* ---------- Menu ---------- */
+nav {
+    background-color: #2c3e50;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 14px;
+}
+
+nav a:hover {
+    background-color: #f28c28;
+}
+
+/* ---------- Treść ---------- */
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #1e2a38;
+    border-bottom: 3px solid #f28c28;
+    padding-bottom: 5px;
+}
+
+.opis {
+    background-color: white;
+    padding: 15px 20px;
+    border-left: 5px solid #f28c28;
+    line-height: 1.5;
+}
+
+/* ---------- Kafelki ---------- */
+.kafelki {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.kafelek {
+    flex: 1 1 200px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: #222;
+}
+
+a.kafelek:hover {
+    background-color: #fff3e6;
+}
+
+.kafelek h3 {
+    margin-top: 0;
+    color: #1e2a38;
+}
+
+.statystyka {
+    text-align: center;
+}
+
+.liczba {
+    font-size: 40px;
+    font-weight: bold;
+    color: #f28c28;
+    margin: 0;
+}
+
+/* ---------- Tabele ---------- */
+.tabela-kontener {
+    overflow-x: auto;   /* przewijanie tabeli na telefonie */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #1e2a38;
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #fff3e6;
+}
+
+.akcje {
+    display: flex;
+    gap: 5px;
+}
+
+.akcje form {
+    margin: 0;
+}
+
+.dostepny {
+    color: #1e8449;
+    font-weight: bold;
+}
+
+.niedostepny {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* ---------- Przyciski ---------- */
+.przycisk {
+    display: inline-block;
+    background-color: #f28c28;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.przycisk:hover {
+    background-color: #d9731a;
+}
+
+.przycisk.maly {
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+.przycisk.czerwony {
+    background-color: #c0392b;
+}
+
+.przycisk.szary {
+    background-color: #7f8c8d;
+}
+
+.przycisk.aktywny {
+    background-color: #1e2a38;
+}
+
+/* ---------- Filtry nad tabelą ---------- */
+.filtry {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.filtry input,
+.filtry select {
+    padding: 7px;
+}
+
+.ukryty {
+    display: none;
+}
+
+/* ---------- Formularze ---------- */
+.formularz {
+    background-color: white;
+    padding: 20px;
+    max-width: 500px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.formularz.szeroki {
+    max-width: 750px;
+}
+
+.formularz label,
+.etykieta {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.formularz input,
+.formularz select,
+.formularz textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.formularz input:focus,
+.formularz select:focus,
+.formularz textarea:focus {
+    border-color: #f28c28;
+    outline: none;
+}
+
+.formularz button {
+    margin-top: 15px;
+}
+
+.lista-sprzetu {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+}
+
+.formularz label.checkbox {
+    font-weight: normal;
+    margin-top: 6px;
+}
+
+.formularz label.checkbox input {
+    width: auto;
+    margin-right: 6px;
+}
+
+.koszt {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+#koszt {
+    color: #f28c28;
+}
+
+/* ---------- Komunikaty ---------- */
+.komunikat {
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin: 8px 0;
+}
+
+.sukces {
+    background-color: #d5f5e3;
+    color: #1e8449;
+    border: 1px solid #1e8449;
+}
+
+.blad {
+    background-color: #fadbd8;
+    color: #c0392b;
+    border: 1px solid #c0392b;
+}
+
+/* ---------- Stopka ---------- */
+footer {
+    background-color: #1e2a38;
+    color: #ccc;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+/* ---------- Mniejsze ekrany (telefon) ---------- */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .autor {
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        border-bottom: 1px solid #3d566e;
+    }
+
+    .akcje {
+        flex-direction: column;
+    }
+}
