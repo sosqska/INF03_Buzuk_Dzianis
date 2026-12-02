@@ -6,7 +6,7 @@ require 'includes/naglowek.php';
 
 <section class="opis">
     <p>
-        <strong>BuzzRent</strong> to wypożyczalnia sprzętu komputerowego.
+        <strong>SmartRent</strong> to wypożyczalnia sprzętu komputerowego.
         Wypożyczamy laptopy, monitory, projektory, drukarki, tablety i akcesoria
         – na jeden dzień albo na dłużej. Płacisz tylko za dni, w których korzystasz ze sprzętu.
     </p>

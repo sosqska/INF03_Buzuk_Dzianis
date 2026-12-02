@@ -1,8 +1,8 @@
 {
-  "name": "BuzzRent (PHP + MariaDB)",
+  "name": "SmartRent (PHP + MariaDB)",
   "image": "mcr.microsoft.com/devcontainers/php:8.3",
   "forwardPorts": [8080],
-  "portsAttributes": { "8080": { "label": "BuzzRent", "onAutoForward": "openPreview" } },
+  "portsAttributes": { "8080": { "label": "SmartRent", "onAutoForward": "openPreview" } },
   "postCreateCommand": "bash .devcontainer/setup.sh",
   "postStartCommand": "bash .devcontainer/start.sh"
 }

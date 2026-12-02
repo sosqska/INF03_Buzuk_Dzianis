@@ -1,14 +1,14 @@
-PROJEKT INF.03 – Wypożyczalnia sprzętu komputerowego "BuzzRent"
+PROJEKT INF.03 – Wypożyczalnia sprzętu komputerowego "SmartRent"
 Autor: Dzianis Buzuk, klasa 5TI, nr w dzienniku: 6
 
 URUCHOMIENIE
 1. Uruchom XAMPP i włącz moduły Apache oraz MySQL.
-2. Skopiuj folder "aplikacja" do C:\xampp\htdocs\ (np. jako C:\xampp\htdocs\buzzrent).
+2. Skopiuj folder "aplikacja" do C:\xampp\htdocs\ (np. jako C:\xampp\htdocs\smartrent).
 3. Wejdź na http://localhost/phpmyadmin, zakładka "Import",
    wybierz plik baza_danych/baza.sql i kliknij "Importuj".
    Plik sam tworzy bazę wypozyczalnia_6_buzuk (kodowanie utf8_polish_ci),
    tabele, relacje i dane testowe.
-4. Otwórz w przeglądarce: http://localhost/buzzrent/index.php
+4. Otwórz w przeglądarce: http://localhost/smartrent/index.php
 
 KONFIGURACJA POŁĄCZENIA Z BAZĄ
 Plik: aplikacja/includes/db.php

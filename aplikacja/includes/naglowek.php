@@ -2,7 +2,7 @@
 // Wspólny nagłówek dla wszystkich podstron.
 // Przed dołączeniem tego pliku ustawiamy zmienną $tytul.
 
-$firma = 'BuzzRent';
+$firma = 'SmartRent';
 $autor = 'Dzianis Buzuk';
 $nr_dziennika = '6';   // numer w dzienniku
 $klasa = '5TI';

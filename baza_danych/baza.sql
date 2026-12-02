@@ -1,5 +1,5 @@
 -- =====================================================
--- Projekt INF.03 – Wypożyczalnia sprzętu komputerowego "BuzzRent"
+-- Projekt INF.03 – Wypożyczalnia sprzętu komputerowego "SmartRent"
 -- Autor: Dzianis Buzuk, klasa 5TI, nr w dzienniku: 6
 -- =====================================================
 

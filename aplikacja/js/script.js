@@ -1,5 +1,5 @@
 // =====================================================
-// BuzzRent – skrypty JavaScript
+// SmartRent – skrypty JavaScript
 // Autor: Dzianis Buzuk, 5TI
 // =====================================================
 
