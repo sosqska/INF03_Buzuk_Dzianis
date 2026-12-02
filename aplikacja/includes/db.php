@@ -5,7 +5,7 @@
 $serwer = 'localhost';
 $uzytkownik = 'root';
 $haslo = '';
-$nazwa_bazy = 'wypozyczalnia_NR_buzuk';
+$nazwa_bazy = 'wypozyczalnia_6_buzuk';
 
 // Wyłączamy wyjątki – błędy sprawdzamy sami za pomocą if
 mysqli_report(MYSQLI_REPORT_OFF);

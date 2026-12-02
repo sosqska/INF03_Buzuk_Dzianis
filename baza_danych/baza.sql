@@ -1,12 +1,12 @@
 -- =====================================================
 -- Projekt INF.03 – Wypożyczalnia sprzętu komputerowego "BuzzRent"
--- Autor: Dzianis Buzuk, klasa 5TI, nr w dzienniku: NR
+-- Autor: Dzianis Buzuk, klasa 5TI, nr w dzienniku: 6
 -- =====================================================
 
-CREATE DATABASE IF NOT EXISTS wypozyczalnia_NR_buzuk
+CREATE DATABASE IF NOT EXISTS wypozyczalnia_6_buzuk
   CHARACTER SET utf8 COLLATE utf8_polish_ci;
 
-USE wypozyczalnia_NR_buzuk;
+USE wypozyczalnia_6_buzuk;
 SET NAMES utf8;
 
 -- ---------- Tabela: klienci ----------

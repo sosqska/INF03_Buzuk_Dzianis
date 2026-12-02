@@ -4,7 +4,7 @@
 
 $firma = 'BuzzRent';
 $autor = 'Dzianis Buzuk';
-$nr_dziennika = 'NR';   // numer w dzienniku
+$nr_dziennika = '6';   // numer w dzienniku
 $klasa = '5TI';
 ?>
 <!DOCTYPE html>

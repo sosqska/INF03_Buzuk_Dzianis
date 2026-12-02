@@ -4,7 +4,7 @@
 -- Każde zapytanie uruchamiamy osobno w phpMyAdmin (zakładka SQL)
 -- =====================================================
 
-USE wypozyczalnia_NR_buzuk;
+USE wypozyczalnia_6_buzuk;
 
 -- ===== ZADANIE 9 =====
 
